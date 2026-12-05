@@ -1,0 +1,6 @@
+{
+  "name": "知卷学堂",
+  "description": "智能作业网站聚合搜卷与在线做题工作台：支持单选及多选知名中小学作业与题库网站，输入试卷需求或知识点后自动联网搜卷、解析试题并在线答题批改。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
